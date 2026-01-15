@@ -7,14 +7,14 @@ Answer the following questions in your own words. Each response should be 2-4 se
 What is the difference between the `<head>` and `<body>` sections of an HTML document? What kind of content goes in each?
 
 **Your Answer:**
-
+The difference between a head and a body tag is that the body tag is where the main content of the webpage ends up going like all the paragraphs, headings, links, footers, etc. A head tag is what does the inside work like linking stylesheets and javascript files to the html and making a title for the webpage.
 
 ## Question 2: Semantic HTML
 
 Why should we use semantic elements like `<header>`, `<main>`, and `<footer>` instead of using `<div>` tags for everything?
 
 **Your Answer:**
-
+For accessibility 
 
 ## Question 3: CSS Selectors
 
@@ -36,7 +36,17 @@ Write THREE different CSS rules:
 **Your Answer:**
 
 ```css
+ul {
+  background-color: yellow;
+}
 
+.vegetables {
+  color: green;
+}
+
+#favorite {
+  font-style: bold;
+}
 ```
 
 
@@ -45,7 +55,7 @@ Write THREE different CSS rules:
 In your own words, explain the four parts of the CSS box model (content, padding, border, margin). What is the purpose of each part?
 
 **Your Answer:**
-
+The content are the elements inside of the box. Padding creates space inside of the box which we can use for creating distance between the content and the border. Border creates the actual box itself and we can manipulate that border by changing its color and size. Margin creates space outside of the box which can be used for spacing.
 
 ## Question 5: Box-Sizing
 

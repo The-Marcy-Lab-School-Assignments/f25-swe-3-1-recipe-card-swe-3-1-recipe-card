@@ -10,7 +10,41 @@ ul {
 }
 
 img {
-  width: 100%;
+  width: 25%;
 }
 
 /* Add your CSS below */
+
+body {
+  background-color: rgb(244, 211, 168);
+  color: rgb(154, 146, 80);
+  font-family: sans-serif;
+  text-align: center;
+}
+
+h1, h2 {
+  color: blue;
+  font-size: x-large;
+}
+
+a {
+  color: turquoise;
+  text-decoration: none;
+}
+
+a:hover {
+  background-color: white;
+}
+
+section {
+  background-color: turquoise;
+  text-align: left;
+}
+
+.listElems {
+  font-style: italic;
+}
+
+#caption {
+  font-style: italic;
+}
