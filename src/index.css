@@ -7,10 +7,122 @@
 
 ul {
   list-style: none;
+  padding: 0.5rem 1rem;
+  border-radius: 10px;
+
+
 }
 
 img {
   width: 100%;
 }
 
+ol {
+  text-align: left;
+  padding: 0.5rem 1rem;
+  border: 5px;
+  border-left: 5px;
+}
+
 /* Add your CSS below */
+nav {
+  color: darkgreen;
+  background-color: transparent;
+  text-decoration: none;
+}
+
+nav>a {
+  color: darkgreen;
+  background-color: forestgreen;
+  text-decoration: none;
+  padding: 0.5rem 1rem;
+  margin-right: 5px;
+  border-radius: 10px;
+  border: 2px solid rgb(41, 166, 41);
+
+}
+
+nav>a:hover {
+  color: navajowhite;
+  background-color: darkolivegreen;
+  text-decoration: none;
+  border: 2px solid rgb(24, 94, 24);
+
+}
+
+img {
+  width: 100%;
+  border-radius: 10px;
+}
+
+figure {
+  max-width: 900px;
+  border-radius: 10px;
+  background-color: #5c2c06;
+  border: 2px solid #753908;
+
+}
+
+body {
+  max-width: 600px;
+  margin: auto;
+  font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+  background-color: #43270F;
+  color: peru;
+  text-align: center;
+}
+
+h1 {
+  color: darkgoldenrod;
+  font-size: large;
+  font-weight: bold;
+  border-bottom: 2px solid rgb(134, 98, 6);
+  padding-bottom: 5px;
+}
+
+h2 {
+  color: black;
+  font-size: medium;
+  border-bottom: 2px;
+  padding-bottom: 5px;
+}
+
+h3 {
+  color: rgb(76, 85, 95);
+  font-size: medium;
+  border-bottom: 0.5px;
+  padding-bottom: 2px;
+
+}
+
+section {
+  color: brown;
+  background-color: wheat;
+  padding: 0.5rem 1rem;
+  padding-bottom: 0.5rem;
+  border: 2px solid rgba(165, 42, 42, 0.763);
+}
+
+#idname {
+  font-weight: bold;
+  font-size: medium;
+  font-style: italic;
+  color: gray;
+}
+
+
+.classname {
+  font-weight: light;
+}
+
+header,
+section,
+main,
+footer,
+h1,
+h2,
+ol,
+ul,
+img {
+  margin-bottom: 1rem;
+}
